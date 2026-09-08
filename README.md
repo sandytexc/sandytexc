@@ -1,7 +1,7 @@
 # 💻 About Me  
 Hi there! 👋 I'm Sandeep Yadav, a passionate **DevOps Engineer** with over 3 years of experience in automating workflows, building scalable infrastructure, and enabling efficient development practices. I have a strong background in AWS cloud, automation, containerization and orchestration. 
 
-- 👀 I’m interested in Cloud and DevOps
+- 👀 I’m interested in Cloud, DevOps, Machine Learning, AI
 - 🌱 I’m currently learning Gitops tools and Observability
 - 💞️ I’m looking to collaborate on Open source projects and job opportunities
 - 📫 How to reach me: mmmutsnyadav@gmail.com
@@ -15,6 +15,8 @@ Hi there! 👋 I'm Sandeep Yadav, a passionate **DevOps Engineer** with over 3 y
 - **Monitoring & Security**: Amazon CloudWatch, SonarQube, Trivy, OWASP Dependency Check  
 - **Scripting**: Shell scripting, Python
 - **Agile Methodologies**: Scrum, Kanban Frameworks
+- **ML Lifecycle & DS Concepts**: Feature engineering, model training, evaluation, monitoring, drift detection, MCP, LLM, MLOps, RAG, Langchain, LlamaIndex
+- **ML Lifecycle & DS Concepts**: MLflow, TensorFlow Serving ,Kubeflow
 
 
 ---
